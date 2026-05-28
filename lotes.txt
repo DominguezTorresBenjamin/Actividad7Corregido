@@ -1,0 +1,2 @@
+Lote{numeroLote=1, numeroPiezas=50, fechaFabricacion=2026-05-24}
+Lote{numeroLote=2, numeroPiezas=30, fechaFabricacion=2026-05-24}

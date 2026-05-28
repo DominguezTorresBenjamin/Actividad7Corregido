@@ -1,0 +1,2 @@
+Prenda{modelo='CAM001', tela='Algodon', costoProduccion=120.0, genero='Masculino', temporada='Invierno'}
+Prenda{modelo='PAN001', tela='Mezclilla', costoProduccion=200.0, genero='Femenino', temporada='Verano'}
